@@ -1,0 +1,36 @@
+# Data Processing
+numpy
+pandas
+
+# Machine Learning
+scikit-learn
+
+# Deep Learning
+torch
+
+# NLP and LLM
+transformers
+sentence-transformers
+nltk
+spacy
+
+# LLM Framework
+langchain
+langchain-community
+langchain-huggingface
+
+# Vector Database
+faiss-cpu
+
+# Backend
+fastapi
+uvicorn
+
+# PDF Processing
+pypdf
+
+# Environment Variables
+python-dotenv
+
+# Frontend Integration
+python-multipart

@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Trained models
+models/*.pkl
+models/*.pth
+
+# Cache and uploads
+.cache/
+uploads/
+*.pdf
+
+# IDE settings
+.vscode/
+.idea/

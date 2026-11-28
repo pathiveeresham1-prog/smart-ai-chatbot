@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart AI Chatbot</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>🤖 Smart AI</h2>
+
+            <button onclick="clearChat()" class="new-chat">
+                + New Chat
+            </button>
+
+            <div class="sidebar-info">
+                <h3>AI Technologies</h3>
+                <p>Machine Learning</p>
+                <p>Deep Learning</p>
+                <p>Large Language Model</p>
+                <p>Retrieval Augmented Generation</p>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Chat Area -->
+        <main class="chat-area">
+
+            <header>
+                <h2>Smart AI Chatbot</h2>
+                <span>● Online</span>
+            </header>
+
+
+            <!-- Messages -->
+            <div id="chat-box" class="chat-box">
+
+                <div class="bot-message">
+                    Hello! 👋 Welcome to Smart AI Chatbot.
+                    <br><br>
+                    Ask me anything or upload a PDF document!
+                </div>
+
+            </div>
+
+
+            <!-- Upload PDF -->
+            <div class="upload-section">
+
+                <input
+                    type="file"
+                    id="pdf-file"
+                    accept=".pdf"
+                >
+
+                <button onclick="uploadPDF()">
+                    Upload PDF
+                </button>
+
+                <span id="upload-status"></span>
+
+            </div>
+
+
+            <!-- Message Input -->
+            <div class="input-area">
+
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="Ask something..."
+                    onkeydown="handleEnter(event)"
+                >
+
+                <button onclick="sendMessage()">
+                    Send
+                </button>
+
+            </div>
+
+            <p class="footer">
+                Powered by ML | DL | LLM | RAG
+            </p>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
