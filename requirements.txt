@@ -11,6 +11,7 @@ torch
 # NLP and LLM
 transformers
 sentence-transformers
+sentencepiece
 nltk
 spacy
 
@@ -24,7 +25,7 @@ faiss-cpu
 
 # Backend
 fastapi
-uvicorn
+uvicorn[standard]
 
 # PDF Processing
 pypdf
@@ -32,5 +33,5 @@ pypdf
 # Environment Variables
 python-dotenv
 
-# Frontend Integration
+# File Upload
 python-multipart
